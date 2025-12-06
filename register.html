@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun - SIKAS</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <div class="auth-container">
+    <h1>Daftar Akun SIKAS</h1>
+    <form class="auth-form" action="#" method="POST">
+      <div class="input-group">
+        <label for="nama-lengkap">Nama Lengkap</label>
+        <input type="text" id="nama-lengkap" name="nama-lengkap" required>
+      </div>
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      <div class="input-group">
+        <label for="confirm-password">Konfirmasi Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+      </div>
+      <button type="submit" class="btn">Daftar</button>
+    </form>
+    <div class="auth-links">
+      <p>Sudah punya akun? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+  <script src="auth.js"></script>
+</body>
+</html>

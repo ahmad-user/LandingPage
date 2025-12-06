@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIKAS - Point of Sale Digital Modern untuk Bisnis Anda</title>
+    <meta name="description" content="Simplifikasi operasi bisnis Anda dengan SIKAS. Sistem point of sale digital modern untuk retail dan restoran. Coba gratis hari ini!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💰</text></svg>">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-loading">SIKAS</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">SIKAS</a>
+            <nav>
+                <ul class="navbar">
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#features">Fitur</a></li>
+                    <li><a href="#benefits">Keunggulan</a></li>
+                    <li><a href="#pricing">Harga</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-secondary">Masuk</a>
+                <a href="register.html" class="btn btn-primary">Daftar</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="letter">S</span>
+                        <span class="letter">i</span>
+                        <span class="letter">m</span>
+                        <span class="letter">p</span>
+                        <span class="letter">l</span>
+                        <span class="letter">i</span>
+                        <span class="letter">f</span>
+                        <span class="letter">i</span>
+                        <span class="letter">k</span>
+                        <span class="letter">a</span>
+                        <span class="letter">s</span>
+                        <span class="letter">i</span>
+                        <span class="letter">kan</span>
+                        <br>
+                        <span class="letter">Operasi</span>
+                        <span class="letter">Bisnis</span>
+                        <span class="letter">Anda</span>
+                        <span class="letter">dengan</span>
+                        <span class="letter">Point</span>
+                        <span class="letter">of</span>
+                        <span class="letter">Sale</span>
+                        <span class="letter">Digital</span>
+                        <br>
+                        <span class="letter">Terdepann</span>
+                    </h1>
+                    <p class="hero-subtitle">SIKAS membantu ribuan bisnis retail dan restoran di Indonesia meningkatkan efisiensi operasional dan pengalaman pelanggan yang luar biasa.</p>
+    <div class="hero-buttons">
+                        <a href="register.html" class="btn btn-primary">Coba Gratis</a>
+                        <a href="login.html" class="btn btn-secondary">Lihat Demo</a>
+                    </div>
+                </div>
+                <div class="hero-illustration">
+                    <div class="cashier-illustration">
+                        <svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="20" y="50" width="260" height="130" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="10" filter="drop-shadow(0 10px 20px rgba(0,0,0,0.1))"/>
+                            <rect x="30" y="70" width="240" height="20" fill="#333" rx="5"/>
+                            <rect x="30" y="100" width="240" height="60" fill="#fff" stroke="#ddd" rx="5"/>
+                            <text x="150" y="125" text-anchor="middle" font-family="Poppins" font-size="18" fill="#333">Point of Sale</text>
+                            <text x="150" y="145" text-anchor="middle" font-family="Poppins" font-size="14" fill="#666">SIKAS</text>
+                            <rect x="40" y="20" width="30" height="10" fill="#FFD700" rx="2">
+                                <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+                            </rect>
+                            <rect x="80" y="20" width="30" height="10" fill="#FFD700" rx="2">
+                                <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+                            </rect>
+                            <rect x="120" y="20" width="30" height="10" fill="#FFD700" rx="2">
+                                <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1s" repeatCount="indefinite"/>
+                            </rect>
+                            <rect x="160" y="20" width="30" height="10" fill="#FFD700" rx="2">
+                                <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1.5s" repeatCount="indefinite"/>
+                            </rect>
+                        </svg>
+                        <div class="floating-elements">
+                            <div class="floating-cash">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFD700">
+                                    <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4Z"/>
+                                    <path d="M15,8H11V10H15V8M15,12H11V14H15V12Z"/>
+                                </svg>
+                            </div>
+                            <div class="floating-receipt">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#FFD700">
+                                    <path d="M4,6H2V20A2,2 0 0,0 4,22H18V20H4V6M20,2H8A2,2 0 0,0 6,4V16A2,2 0 0,0 8,18H20A2,2 0 0,0 22,16V4A2,2 0 0,0 20,2M18,7H10V9H18V7M16,11H10V13H16V11Z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Fitur Unggulan SIKAS</h2>
+            <p class="section-subtitle">Dapatkan semua yang Anda butuhkan untuk mengelola bisnis retail atau restoran dengan mudah</p>
+            <div class="features-grid">
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19,11H5V8H19V11Z"/>
+                            <path d="M17,14V9H7V14H8V10H16V14H17Z"/>
+                        </svg>
+                    </div>
+                    <h3>Manajemen Stok Pintar</h3>
+                    <p>Pantau inventaris real-time, dapatkan notifikasi stok rendah, dan optimalkan persediaan untuk efisiensi maksimal.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,2A9,9 0 0,0 3,11V13C3,14.66 4.34,16 6,16V18A3,3 0 0,0 9,21V18H15V21A3,3 0 0,0 18,18V16C19.66,16 21,14.66 21,13V11A9,9 0 0,0 12,2M12,4A7,7 0 0,1 19,11V13A3,3 0 0,0 16,16H8A3,3 0 0,0 5,13V11A7,7 0 0,1 12,4Z"/>
+                        </svg>
+                    </div>
+                    <h3>Multiple Payment Method</h3>
+                    <p>Terima pembayaran tunai, kartu debit/kredit, e-wallet, QRIS, dan transfer bank dalam satu platform.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16,6L18.29,8.29L13.41,13.17L9.41,9.17L2,16.59L3.41,18L9,12.41L13.59,17L19.71,10.88L22,13.17V6H16Z"/>
+                        </svg>
+                    </div>
+                    <h3>Laporan & Analitik</h3>
+                    <p>Dashboard real-time dengan laporan penjualan, pendapatan, produk terlaris, dan analitik pelanggan.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,2C13.1,2 14,2.9 14,4C14,5.1 13.1,6 12,6C10.9,6 10,5.1 10,4C10,2.9 10.9,2 12,2M21,9V16C21,18.76 18.76,21 16,21H8C5.24,21 3,18.76 3,16V9C3,6.24 5.24,4 8,4H9V5C9,6.66 10.34,8 12,8C13.66,8 15,6.66 15,5V4H16C18.76,4 21,6.24 21,9Z"/>
+                            <path d="M12,10A2,2 0 0,0 10,12A2,2 0 0,0 12,14A2,2 0 0,0 14,12A2,2 0 0,0 12,10Z"/>
+                        </svg>
+                    </div>
+                    <h3>Customer Loyalty Program</h3>
+                    <p>Bangun loyalitas pelanggan dengan program membership, poin reward, dan diskon khusus.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M4,6H2V20A2,2 0 0,0 4,22H18V20H4V6M20,2H8A2,2 0 0,0 6,4V16A2,2 0 0,0 8,18H20A2,2 0 0,0 22,16V4A2,2 0 0,0 20,2M18,7H10V9H18V7M16,11H10V13H16V11Z"/>
+                        </svg>
+                    </div>
+                    <h3>Invoice & Receipt</h3>
+                    <p>Generate faktur dan struk otomatis, kirim melalui email/SMS, dan kelola riwayat transaksi dengan mudah.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M15,9H9V15H15V9Z"/>
+                        </svg>
+                    </div>
+                    <h3>Multi-Location Support</h3>
+                    <p>Kelola beberapa toko atau outlet dalam satu dashboard, sinkronisasi data antar lokasi secara real-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Mengapa Pilih SIKAS?</h2>
+            <p class="section-subtitle">Bergabunglah dengan lebih dari 500.000 bisnis yang telah percayakan operasional mereka pada SIKAS</p>
+            <div class="benefits-grid">
+                <div class="benefit-item counter-item">
+                    <div class="counter" data-target="98">0</div>
+                    <h3>Upaya Implementasi Efektif</h3>
+                    <p>98% bisnis mengalami peningkatan efisiensi operasional setelah 3 bulan menggunakan SIKAS</p>
+                </div>
+                <div class="benefit-item counter-item">
+                    <div class="counter" data-target="1500000">0</div>
+                    <h3>Transaksi Diproses</h3>
+                    <p>Lebih dari 1.5 juta transaksi berhasil diproses setiap bulannya</p>
+                </div>
+                <div class="benefit-item counter-item">
+                    <div class="counter" data-target="24">0</div>
+                    <h3>Support Teknis</h3>
+                    <p>Tim support teknis kami siap membantu 24 jam sehari</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Paket Harga Terjangkau</h2>
+            <p class="section-subtitle">Pilih paket yang sesuai dengan kebutuhan bisnis Anda</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Gratis</h3>
+                    <div class="price">Rp0<span>/bulan</span></div>
+                    <ul class="pricing-features">
+                        <li>Hingga 50 transaksi/bulan</li>
+                        <li>Manajemen stok dasar</li>
+                        <li>Laporan penjualan sederhana</li>
+                        <li>1 pengguna</li>
+                        <li>Support email</li>
+                    </ul>
+                    <button class="btn btn-secondary">Mulai Gratis</button>
+                </div>
+                <div class="pricing-card popular">
+                    <h3>Premium</h3>
+                    <div class="price">Rp49.000<span>/bulan</span></div>
+                    <ul class="pricing-features">
+                        <li>Unlimited transaksi</li>
+                        <li>Semua fitur premium</li>
+                        <li>Anonym multi-user</li>
+                        <li>Analytics lanjutan</li>
+                        <li>Multi-lokasi support</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <button class="btn btn-primary">Pilih Paket</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Rp149.000<span>/bulan</span></div>
+                    <ul class="pricing-features">
+                        <li>Semua fitur Premium</li>
+                        <li>Custom integrations</li>
+                        <li>Dedicated account manager</li>
+                        <li>API access</li>
+                        <li>Custom training</li>
+                        <li>24/7 phone support</li>
+                    </ul>
+                    <button class="btn btn-secondary">Hubungi Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Apa Kata Pelanggan Kami?</h2>
+            <p class="section-subtitle">Pengalaman langsung dari bisnis yang telah sukses menggunakan SIKAS</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-content">"Sikas benar-benar mengubah cara kami berjualan. Paling suka dengan fitur analytics nya yang memudahkan saya untuk mengambil keputusan strategis."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Ahmad Rizki</h4>
+                            <p>Pemilik Toko Sembako Makmur, Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-content">"Sistem yang sangat user-friendly. Staf saya mudah beradaptasi dan pelanggan merasakan perbedaan. Revenue meningkat 35% dalam 6 bulan!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Sartika Putri</h4>
+                            <p>Manajer Resto Seru Berkumpul, Bandung</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-content">"Support team-nya luar biasa responsived. Setiap ada masalah, langsung teratasi dalam hitungan jam. Mantap deh Sikas!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Budi Santoso</h4>
+                            <p>Pemilik Warung Kopi Paling Enak, Yogyakarta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <p class="section-subtitle">Temukan jawaban atas pertanyaan umum tentang Sikas</p>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Apa itu Sikas?
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Sikas adalah sistem point of sale (POS) digital yang dirancang khusus untuk membantu bisnis retail dan restoran di Indonesia mengelola operasional mereka dengan lebih efisien.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Berapa biaya untuk menggunakan Sikas?
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Kami menyediakan paket gratis untuk 50 transaksi/bulan, paket Premium Rp49.000/bulan untuk unlimited transaksi, dan paket Enterprise Rp149.000/bulan untuk solusi custom.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Apakah data saya aman?
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Ya, keamanan data adalah prioritas utama kami. Kami menggunakan enkripsi 256-bit dan server berstandar keamanan internasional. Semua data disimpan dengan aman di cloud yang terlindungi.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Berapa lama proses implementasi?
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Rata-rata proses implementasi memakan waktu 7-14 hari kerja, tergantung kompleksitas bisnis Anda. Tim kami akan membantu dari awal sampai launching.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Apakah dapat digunakan offline?
+                        <span class="arrow">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Ya, aplikasi Sikas dapat berjalan dalam mode offline untuk transaksi lokal. Data akan tersimpan secara lokal dan disinkronisasi otomatis saat koneksi internet tersedia kembali.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SIKAS</h4>
+                <p>Solusi Point of Sale digital terdepan untuk bisnis retail dan restoran di Indonesia.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="Facebook">f</a>
+                    <a href="#" class="social-icon" title="Instagram">i</a>
+                    <a href="#" class="social-icon" title="Twitter">t</a>
+                    <a href="#" class="social-icon" title="LinkedIn">l</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Produk</h4>
+                <ul>
+                    <li><a href="#features">Fitur</a></li>
+                    <li><a href="#pricing">Harga</a></li>
+                    <li><a href="#">Integrasi</a></li>
+                    <li><a href="#">API</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Dukungan</h4>
+                <ul>
+                    <li><a href="#faq">Panduan</a></li>
+                    <li><a href="#">Kontak Kami</a></li>
+                    <li><a href="#">Forum Komunitas</a></li>
+                    <li><a href="#">Status Sistem</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Perusahaan</h4>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Partner</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <p>Email: support@kasirpintar.id</p>
+                <p>Tel: 021-1234-5678</p>
+                <p>Jl. Teknologi No. 123<br>Jakarta, Indonesia 12345</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sikas. Semua hak dilindungi. | <a href="#">Kebijakan Privasi</a> | <a href="#">Syarat & Ketentuan</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
